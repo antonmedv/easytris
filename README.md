@@ -2,9 +2,9 @@
 
 Relaxed Tetris-like game for desktop and mobile.
 
-**[Play it](https://medv.io/easytris/)**
+**[Play it](https://antonmedv.github.io/easytris/)**
 
-[![Easytris: a board with a well open down the right edge and the I-piece on its way into it.](public/og.png)](https://medv.io/easytris/)
+[![Easytris: a board with a well open down the right edge and the I-piece on its way into it.](public/og.png)](https://antonmedv.github.io/easytris/)
 
 No score, no next-piece preview. The main idea is that pieces are not really random.
 
